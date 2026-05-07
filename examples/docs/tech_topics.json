@@ -1,0 +1,20 @@
+[
+    {
+        "title": "REST API Design",
+        "description": "RESTful API design principles for building scalable web services",
+        "topics": ["HTTP methods", "status codes", "authentication", "versioning", "pagination"],
+        "best_practice": "Use nouns for resource names and HTTP methods for actions"
+    },
+    {
+        "title": "Database Optimization",
+        "description": "Techniques for improving database query performance and efficiency",
+        "topics": ["indexing", "query optimization", "connection pooling", "caching", "normalization"],
+        "best_practice": "Always profile queries before adding indexes"
+    },
+    {
+        "title": "Container Deployment",
+        "description": "Docker and Kubernetes best practices for application deployment",
+        "topics": ["Dockerfile", "docker-compose", "Kubernetes pods", "services", "ingress"],
+        "best_practice": "Use multi-stage builds to minimize image size"
+    }
+]

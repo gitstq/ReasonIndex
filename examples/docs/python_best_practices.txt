@@ -1,0 +1,21 @@
+Python Programming Best Practices
+
+Python is a versatile, high-level programming language known for its readability and simplicity. Here are some best practices for writing clean, efficient Python code.
+
+Code Style
+Follow PEP 8 guidelines for consistent code formatting. Use meaningful variable names and keep functions focused on a single responsibility.
+
+Type Hints
+Use type hints to improve code readability and enable static type checking. Type hints make it easier for other developers to understand expected input and output types.
+
+Error Handling
+Use specific exception types rather than bare except clauses. Always clean up resources using context managers (with statements) to ensure proper resource management.
+
+Virtual Environments
+Always use virtual environments for project isolation. This prevents dependency conflicts between different projects.
+
+Documentation
+Write docstrings for all public functions, classes, and modules. Use the Google or NumPy docstring format for consistency.
+
+Performance
+Use list comprehensions instead of for loops when appropriate. Leverage built-in functions and standard library modules for common operations. Profile your code before optimizing.

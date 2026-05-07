@@ -1,0 +1,6 @@
+name,category,difficulty,popularity,description
+Python,Programming,Beginner,95,A versatile programming language for web development and data science
+JavaScript,Programming,Beginner,90,The language of the web for interactive frontend development
+Rust,System,Advanced,75,A memory-safe systems programming language with zero-cost abstractions
+Go,System,Intermediate,80,A simple and efficient language for building scalable backend services
+TypeScript,Programming,Intermediate,85,A typed superset of JavaScript for large-scale applications
